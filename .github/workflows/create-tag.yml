@@ -13,11 +13,11 @@ permissions:
 
 jobs:
     create_tag:
-        runs-on: ubuntu-latest
+        runs-on: arc-linux-lite
 
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Create and Push Tag
               env:
